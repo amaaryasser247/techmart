@@ -1,0 +1,41 @@
+import { Brand } from "./Brand";
+import { Category } from "./Category";
+import { Subcategory } from "./Subcategory";
+
+export interface CartResponse {
+    status: string;
+    message: string;
+    numOfCartItems: number;
+    cartId: string;
+    data: Cart;
+}
+
+interface Cart {
+    _id: string;
+    cartOwner: string;
+    products: CartProduct[];
+    createdAt: string;
+    updatedAt: string;
+    __v: number;
+    totalCartPrice: number;
+}
+
+export interface CartProduct {
+    count: number;
+    _id: string;
+    product: Product;
+    price: number;
+}
+
+interface Product {
+    subcategory: Subcategory[];
+    _id: string;
+    title: string;
+    slug: string;
+    quantity: number;
+    imageCover: string;
+    category: Category;
+    brand: Brand;
+    ratingsAverage: number;
+    id: string;
+}

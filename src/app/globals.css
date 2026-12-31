@@ -1,0 +1,176 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: var(--font-sans);
+    --font-sans: var(--font-sans);
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+    --background: #fafaf8;
+    --foreground: #192321;
+    --card: #ffffff;
+    --card-foreground: #192321;
+    --popover: #ffffff;
+    --popover-foreground: #192321;
+    --primary: #1d2c26;
+    --primary-foreground: #fafaf8;
+    --secondary: #edf2e5;
+    --secondary-foreground: #1d2c26;
+    --muted: #f3f6ee;
+    --muted-foreground: #5f685c;
+    --accent: #e9efdf;
+    --accent-foreground: #1d2c26;
+    --destructive: #dc2626;
+    --border: #e2e5dc;
+    --input: #d9dfd3;
+    --ring: #577941;
+    --chart-1: #1d2c26;
+    --chart-2: #577941;
+    --chart-3: #84a95e;
+    --chart-4: #b7d397;
+    --chart-5: #d0ed98;
+    --radius: 0.75rem;
+    --sidebar: #f3f6ee;
+    --sidebar-foreground: #192321;
+    --sidebar-primary: #1d2c26;
+    --sidebar-primary-foreground: #fafaf8;
+    --sidebar-accent: #e9efdf;
+    --sidebar-accent-foreground: #1d2c26;
+    --sidebar-border: #e2e5dc;
+    --sidebar-ring: #577941;
+}
+
+.dark {
+    --background: #111916;
+    --foreground: #eef2ea;
+    --card: #192420;
+    --card-foreground: #eef2ea;
+    --popover: #192420;
+    --popover-foreground: #eef2ea;
+    --primary: #d0ed98;
+    --primary-foreground: #14201b;
+    --secondary: #22302a;
+    --secondary-foreground: #e5ede0;
+    --muted: #1e2b25;
+    --muted-foreground: #a5b2a6;
+    --accent: #24352d;
+    --accent-foreground: #d0ed98;
+    --destructive: #f87171;
+    --border: #2a3a32;
+    --input: #2e4037;
+    --ring: #a8d46f;
+    --chart-1: #d0ed98;
+    --chart-2: #84a95e;
+    --chart-3: #577941;
+    --chart-4: #3d5a46;
+    --chart-5: #24352d;
+    --sidebar: #16201c;
+    --sidebar-foreground: #eef2ea;
+    --sidebar-primary: #d0ed98;
+    --sidebar-primary-foreground: #14201b;
+    --sidebar-accent: #24352d;
+    --sidebar-accent-foreground: #d0ed98;
+    --sidebar-border: #2a3a32;
+    --sidebar-ring: #a8d46f;
+}
+
+@keyframes tm-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@layer utilities {
+  .animate-fade-up {
+    animation: tm-fade-up 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up {
+    animation: none;
+  }
+}
+
+html.theme-switching,
+html.theme-switching *,
+html.theme-switching *::before,
+html.theme-switching *::after {
+  transition: none !important;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 9999;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    }
+  html {
+    @apply font-sans scroll-smooth;
+    }
+  body {
+    @apply bg-background text-foreground;
+    }
+    button {
+      @apply cursor-pointer;
+    }
+}
