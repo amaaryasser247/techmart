@@ -166,12 +166,7 @@ export default function SignIn() {
             />
 
             <div className="relative z-10">
-              <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-[11px] font-semibold tracking-[0.16em] text-[#d0ed98]">
-                <span className="size-1.5 rounded-full bg-[#d0ed98]" />
-                TECHMART ACCOUNT
-              </div>
-
-              <h2 className="mt-8 text-4xl font-semibold leading-[1.08] tracking-[-0.04em]">
+              <h2 className="text-4xl font-semibold leading-[1.08] tracking-[-0.04em]">
                 Your everyday tech,
                 <br />
                 all in one{" "}
