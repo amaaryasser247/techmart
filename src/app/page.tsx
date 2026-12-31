@@ -89,10 +89,6 @@ export default function Home() {
           className="relative grid overflow-hidden rounded-[24px] bg-[#e9efdf] dark:bg-[#192420] dark:ring-1 dark:ring-[#2a3a32] lg:min-h-[560px] lg:grid-cols-[1.05fr_1fr]"
         >
           <div className="relative z-10 px-6 py-12 sm:px-12 sm:py-14 lg:py-16">
-            <p className="mb-6 flex items-center gap-2 text-[10px] font-bold tracking-[0.2em] dark:text-[#d0ed98]">
-              <span className="size-1.5 shrink-0 rounded-full bg-[#577941] dark:bg-[#d0ed98]" />{" "}
-              EVERYDAY TECH. EXTRAORDINARY POSSIBILITIES.
-            </p>
             <h1
               id="hero-title"
               className="max-w-xl text-[clamp(2.7rem,5.3vw,4.6rem)] leading-[1.04] font-semibold tracking-[-0.065em]"

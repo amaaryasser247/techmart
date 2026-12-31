@@ -67,10 +67,6 @@ export default async function SubCategoryDetails({
           </div>
 
           <div className="flex-1 space-y-2">
-            <p className="flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[#5c754b] dark:text-[#a8d46f]">
-              <span className="size-1.5 rounded-full bg-[#577941] dark:bg-[#d0ed98]" />
-              SubCategory
-            </p>
             <h1 className="text-3xl font-semibold tracking-[-0.04em] text-[#192321] dark:text-[#eef2ea] sm:text-4xl">
               {subcategory.name}
               <span className="text-[#63893d] dark:text-[#d0ed98]">.</span>

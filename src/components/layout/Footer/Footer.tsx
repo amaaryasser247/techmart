@@ -76,11 +76,6 @@ export default function Footer() {
               Thoughtfully chosen tech and essentials designed to make every
               part of your day feel smoother.
             </p>
-
-            <div className="flex items-center gap-2 pt-1 text-xs font-medium text-[#b3c2b6]">
-              <span className="size-2 rounded-full bg-[#d0ed98]" />
-              <span>Secure online checkout &amp; order tracking</span>
-            </div>
           </div>
 
           {/* Shop */}

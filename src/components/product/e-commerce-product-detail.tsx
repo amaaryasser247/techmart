@@ -405,10 +405,6 @@ export default function ProductDetail({
           >
             <div className="mb-6 flex flex-wrap items-end justify-between gap-3 border-b border-[#e2e5dc] pb-4 dark:border-[#2a3a32]">
               <div>
-                <p className="mb-1 flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[#5c754b] dark:text-[#a8d46f]">
-                  <span className="size-1.5 rounded-full bg-[#577941] dark:bg-[#d0ed98]" />
-                  Similar picks
-                </p>
                 <h2
                   id="related-products-heading"
                   className="text-2xl font-semibold tracking-[-0.03em] text-[#192321] dark:text-[#eef2ea]"

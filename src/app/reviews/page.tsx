@@ -23,10 +23,6 @@ export default async function ReviewsPage() {
             <MessageSquareText className="size-6" />
           </div>
           <div>
-            <p className="mb-1 flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[#5c754b] dark:text-[#a8d46f]">
-              <span className="size-1.5 rounded-full bg-[#577941] dark:bg-[#d0ed98]" />
-              Community feedback
-            </p>
             <h1 className="text-3xl font-semibold tracking-[-0.04em] text-[#192321] dark:text-[#eef2ea] sm:text-4xl">
               All Reviews<span className="text-[#63893d] dark:text-[#d0ed98]">.</span>
             </h1>
